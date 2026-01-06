@@ -1,0 +1,28 @@
+*{
+    padding:0;
+    margin: 0;
+    box-sizing: border-box;
+    
+}
+body{
+    overflow-x:hidden;
+    font-family: 'Dancing Script', cursive;
+}
+
+.custom-navbar,
+.custom-navbar .navbar-brand,
+.custom-navbar .nav-link{
+    font-family: 'Poppins', sans-serif;
+}
+
+
+.carousel-item img{
+    width: 100%;
+    height: 80vh;
+    object-fit: cover;
+}
+
+.card-body img{
+    min-width: 50%;
+    max-height: 200px;
+}
